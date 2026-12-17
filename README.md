@@ -1,6 +1,6 @@
 # Spam-Ham Classification using Supervisied Machine Learning Algorithms
 
-## 1. Project Overview
+## Project Overview
 
 This project implements a Machine Learning-based Spam-Ham Classification system that identifies whether a given text message is Spam or Ham (Legitimate message).
 
@@ -8,7 +8,7 @@ The project uses Natural Language Processing (NLP) techniques for text preproces
 
 A FastAPI application provides a REST API endpoint for real-time message classification.
 
-## 2. Project Objectives
+## Project Objectives
 
 - Clean and preprocess text messages using NLP.
 - Convert text into numerical features using TF-IDF.
@@ -20,7 +20,7 @@ A FastAPI application provides a REST API endpoint for real-time message classif
 
  Entire procsses before fitting the model is embedded in pipeline
 
-## 3. Technologies Used
+## Technologies Used
 
 | Technology | Purpose |
 |---|---|
@@ -35,7 +35,7 @@ A FastAPI application provides a REST API endpoint for real-time message classif
 | FastAPI | REST API development |
 | Uvicorn | API server |
 
-## 4. Project Structure
+## Project Structure
 
 ```text
 spam-ham-classifier/
@@ -68,12 +68,12 @@ spam-ham-classifier/
 └── README.md
 ```
 
-## 5. Installation and Setup
+## Installation and Setup
 
 ### Step 1: Clone the repository
 
 ```bash
-git clone <your-github-repository-url>
+git clone 
 cd spam-ham-classifier
 ```
 
@@ -103,7 +103,7 @@ python -m pip install -r requirements.txt
 python -m spacy download en_core_web_sm
 ```
 
-## 6. Model Training
+## Model Training
 
 Data set is split into 80% train_data and 20% test data
 
@@ -124,7 +124,7 @@ The training process includes:
 7. Selecting the best-performing model.
 8. Saving the trained pipeline using Joblib.
 
-## 7. Model Evaluation
+## Model Evaluation
 
 <!-- Run:
 
@@ -142,7 +142,7 @@ The model is evaluated using 20% test data:
 - Average Precision
 - Confusion Matrix
 
-## 8. Prediction
+## Prediction
 
 The trained model can classify new messages as Spam or Ham.
 
@@ -163,7 +163,7 @@ Class labels:
 - 0 = Ham
 - 1 = Spam
 
-## 9. FastAPI Deployment
+## FastAPI Deployment
 
 Start the API server from the project root:
 
@@ -203,7 +203,7 @@ Example response:
 
 The probability shown is illustrative; actual values depend on the trained model.
 
-## 10. Configuration Management
+## Configuration Management
 
 The project uses `configs/config.yaml` to manage:
 
@@ -219,7 +219,7 @@ The project uses `configs/config.yaml` to manage:
 
 This makes it easier to modify project settings without changing the Python source code.
 
-## 11. Future Improvements
+## Future Improvements
 
 - Experiment with Word2Vec and transformer-based embeddings.
 - Add more machine learning algorithms.
