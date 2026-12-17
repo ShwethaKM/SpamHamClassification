@@ -73,7 +73,7 @@ spam-ham-classifier/
 ### Step 1: Clone the repository
 
 ```bash
-git clone 
+git clone https://github.com/ShwethaKM/SpamHamClassification
 cd spam-ham-classifier
 ```
 
