@@ -1,0 +1,44 @@
+
+data:
+  file_path: data/raw/spamhamdata.csv
+  test_size: 0.2
+  random_state: 42
+  stratify : y
+  shuffle : True
+
+
+preprocessing:
+  spacy_model: en_core_web_sm
+  max_features: 5000
+  ngram_range: [1, 1]
+  max_iter: 2000
+  #lowercase: true
+  #remove_punctuation: true
+  #remove_stopwords: false
+
+training:
+  cv_folds: 5
+  scoring: f1
+  model_name: svc
+  kernel: linear
+  class_weight: balanced
+  calibration_method: sigmoid
+  ensemble: false
+
+evaluation:
+  metrics_f1: f1
+
+# evaluation:
+#   metrics:
+#     - accuracy
+#     - precision
+#     - recall
+#     - f1
+#     - roc_auc
+#     - average_precision
+
+prediction:
+  threshold: 0.5
+
+paths:
+  model_path: models/spam_ham_classifier_pipeline.joblib
